@@ -1,0 +1,15 @@
+C:\Users\Marco\Documents\Github\11Laboratorio\11Laboratorio\obj\Debug\net10.0\11Laboratorio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Marco\Documents\Github\11Laboratorio\11Laboratorio\obj\Debug\net10.0\11Laboratorio.AssemblyInfoInputs.cache
+C:\Users\Marco\Documents\Github\11Laboratorio\11Laboratorio\obj\Debug\net10.0\11Laboratorio.AssemblyInfo.cs
+C:\Users\Marco\Documents\Github\11Laboratorio\11Laboratorio\obj\Debug\net10.0\11Laboratorio.csproj.CoreCompileInputs.cache
+C:\Users\Marco\Documents\Github\11Laboratorio\11Laboratorio\obj\Debug\net10.0\11Laboratorio.sourcelink.json
+C:\Users\Marco\Documents\Github\11Laboratorio\11Laboratorio\bin\Debug\net10.0\11Laboratorio.exe
+C:\Users\Marco\Documents\Github\11Laboratorio\11Laboratorio\bin\Debug\net10.0\11Laboratorio.deps.json
+C:\Users\Marco\Documents\Github\11Laboratorio\11Laboratorio\bin\Debug\net10.0\11Laboratorio.runtimeconfig.json
+C:\Users\Marco\Documents\Github\11Laboratorio\11Laboratorio\bin\Debug\net10.0\11Laboratorio.dll
+C:\Users\Marco\Documents\Github\11Laboratorio\11Laboratorio\bin\Debug\net10.0\11Laboratorio.pdb
+C:\Users\Marco\Documents\Github\11Laboratorio\11Laboratorio\obj\Debug\net10.0\11Laboratorio.dll
+C:\Users\Marco\Documents\Github\11Laboratorio\11Laboratorio\obj\Debug\net10.0\refint\11Laboratorio.dll
+C:\Users\Marco\Documents\Github\11Laboratorio\11Laboratorio\obj\Debug\net10.0\11Laboratorio.pdb
+C:\Users\Marco\Documents\Github\11Laboratorio\11Laboratorio\obj\Debug\net10.0\11Laboratorio.genruntimeconfig.cache
+C:\Users\Marco\Documents\Github\11Laboratorio\11Laboratorio\obj\Debug\net10.0\ref\11Laboratorio.dll
